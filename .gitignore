@@ -20,4 +20,4 @@ Config/config.env
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-config.bat
+.env
